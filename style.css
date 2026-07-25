@@ -98,3 +98,18 @@ h2 {
   font-style: italic;
   margin-bottom: 1.5rem;
 }
+.card {
+  background-color: #ffffff;
+  border: 1px solid #e3d9c9;
+  padding: 1.6rem;
+  max-width: 28rem;
+}
+
+.card img {
+  width: 100%;
+}
+.card-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2.4rem;
+}
