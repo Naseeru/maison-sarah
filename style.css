@@ -1,0 +1,41 @@
+body {
+  background-color: white;
+  color: black;
+}
+header {
+  background-color: #333;
+  color: white;
+  text-align: center;
+}
+footer {
+  background-color: #1e1e24;
+  color: #9ca3af;
+  text-align: center;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+}
+h1,
+h2 {
+  color: black;
+  font-size: 2em;
+  margin: 0.67em 0;
+}
+.brand {
+  color: #ff6347;
+  font-size: 1.5rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+.price {
+  color: blue;
+  font-weight: bold;
+}
+.tagline {
+  color: #6b7280;
+  font-size: 1.1rem;
+  font-style: italic;
+  margin-bottom: 1.5rem;
+}
