@@ -114,3 +114,31 @@ h2 {
   flex-wrap: wrap;
   gap: 2.4rem;
 }
+table {
+  max-width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+  margin-bottom: 2.5rem;
+  font-size: 1rem;
+}
+
+th,
+td {
+  border: 1px solid #e3d9c9;
+  padding: 0.8rem 1.2rem;
+  text-align: left;
+}
+thead th {
+  background-color: #1e1e24;
+  color: #ffffff;
+  font-weight: bold;
+  letter-spacing: 0.03em;
+  border-bottom: none;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #f2e9db;
+}
+tbody tr:hover {
+  background-color: #e5e7eb;
+}
