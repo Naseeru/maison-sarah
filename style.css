@@ -1,0 +1,9 @@
+body {
+  background-color: green;
+  color: blue;
+}
+
+nav a {
+  color: yellow;
+  text-decoration: none;
+}
