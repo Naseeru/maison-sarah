@@ -4,43 +4,80 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+     <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
     <title>Menu</title>
   </head>
-  <body>
     <header>
-      <nav>
-        <a href="index.html">Home</a>
-        <a href="menu.html">Menu</a>
-        <a href="order.html">Order</a>
-      </nav>
+       <div class="container header-bar">
+        <div class="brand">Maison Sarah</div>
+        <nav>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="order.html">Order</a></li>
+          </ul>
+        </nav>
+      </div>
     </header>
-    <h1>Menu</h1>
-
-    <ul>
+<main>
+  <div class="container">
+  <h1>Our Menu</h1>
+  <p class="tagline">Freshly prepared meals made with local ingredients every day!</p>
+     <ul>
       <li>
         Bread
         <ul>
-          <li>Pastries: <span>4.00</span></li>
-          <li>Breads: <span>3.00</span></li>
+          <li>Pastries: <span class="price">4.00</span></li>
+          <li>Breads: <span class="price">3.00</span></li>
         </ul>
       </li>
       <li>
         Pastries
         <ul>
-          <li>Cakes: <span>5.00</span></li>
-          <li>Cookies: <span>2.00</span></li>
+          <li>Cakes: <span class="price">5.00</span></li>
+          <li>Cookies: <span class="price">2.00</span></li>
         </ul>
       </li>
       <li>
         Beverages
         <ul>
-          <li>Coffee: <span>3.00</span></li>
-          <li>Tea: <span>2.50</span></li>
+          <li>Coffee: <span class="price">3.00</span></li>
+          <li>Tea: <span class="price">2.50</span></li>
         </ul>
       </li>
     </ul>
-
     <img src="images/maison-bakery.png" alt="Maison Sarah Bakery" />
-    <footer></footer>
+    <section class="specials">
+  <h2>Weekend Specials</h2>
+  
+  <div class="card-row">
+    <article class="card">
+      <img src="images/special-1.png" alt="A freshly pan-seared duck breast served with a rich berry reduction and roasted root vegetables.">
+      <h3>Pan-Seared Duck Breast</h3>
+      <span class="price">$28.50</span>
+    </article>
+
+    <article class="card">
+      <img src="images/special-2.png" alt="A bowl of creamy wild mushroom risotto garnished with shaved truffle and fresh parsley.">
+      <h3>Wild Mushroom Risotto</h3>
+      <span class="price">$22.00</span>
+    </article>
+
+    <article class="card">
+      <img src="images/special-3.png" alt="A slice of house-made pistachio layered cake topped with fresh raspberries and powdered sugar.">
+      <h3>Pistachio Layer Cake</h3>
+      <span class="price">$11.50</span>
+    </article>
+  </div>
+</section>
+       </div> 
+  </main>
+    <footer>
+      <p>&copy; 2026 My Site. All rights reserved.</p>
+    </footer>
+   
   </body>
 </html>
